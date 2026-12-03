@@ -184,7 +184,7 @@ function startAudio(){
     droneGain.connect(filt);
     filt.connect(AC.destination);
     // Relaxing C3 (130.81 Hz) and G3 (196.00 Hz) fifth drone
-    [130.81,196.00].forEach(f=>{
+    [261.63,392.00].forEach(f=>{
       const o=AC.createOscillator();
       o.type='sine';
       o.frequency.value=f;
